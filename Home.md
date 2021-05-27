@@ -1,8 +1,6 @@
 ## **Welcome to the Recolt wiki!**
-### <a href="https://github.com/LazyBuds/recolt/wiki/about-recolt">ℹ️ About Recolt</a> <br> 
-***
+# Recolt offers text-to-speech in 78 different languages , language translation for nearly all languages. And an advance logging.
 
-### <a href="https://github.com/LazyBuds/recolt/wiki/setup">🛠 Setup</a> <br>
-***
+
 
 ### <a href="https://github.com/LazyBuds/recolt/wiki/command-reference">📃 Command Reference</a> <br>
