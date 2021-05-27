@@ -41,5 +41,6 @@
 
 ***
 
-**Languages offered**
+## **Languages offered**
+
 'Afrikaans', 'Albanian', 'Arabic', 'Armenian', 'Bengali', 'Bosnian', 'Catalan', 'Croatian', 'Czech', 'Danish', 'Dutch', 'English', 'Esperanto' ,'Estonian', 'Filipino', 'Finnish', 'French', 'German', 'Greek', 'Gujarati', 'Hindi', 'Hungarian', 'Icelandic', 'Indonesian', 'Italian', 'Japanese', 'Javanese', 'Kannada', 'Khmer', 'Korean', 'Latin', 'Latvian', 'Macedonian', 'Malayalam', 'Marathi', 'Myanmar (Burmese)', 'Nepali', 'Norwegian', 'Polish', 'Portuguese', 'Romanian', 'Russian', 'Serbian', 'Sinhala', 'Slovak', 'Spanish', 'Sundanese', 'Swahili', 'Swedish', 'Tamil', 'Telugu', 'Thai', 'Turkish', 'Ukrainian', 'Urdu', 'Vietnamese', 'Welsh', 'Chinese (Mandarin/China)', 'Chinese (Mandarin/Taiwan)', 'English (US)', 'English (Canada)', 'English (UK)', 'English (UK)', 'English (Australia)', 'English (Ghana)', 'English (India)', 'English (Ireland)', 'English (New Zealand)', 'English (Nigeria)', 'English (Philippines)', 'English (South Africa)', 'English (Tanzania)', 'French (Canada)', 'French (France)', 'Portuguese (Brazil)', 'Portuguese (Portugal)', 'Spanish (Spain)', 'Spanish (United States)'
