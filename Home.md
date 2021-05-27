@@ -3,40 +3,41 @@
 
 
 ***
-**Command List**
-setup modrole : can control all functions of the bot.
+## 📜 **Command List**
 
-setup language :set the default tts language of the bot.
+* **setup modrole** : can control all functions of the bot.
 
-setup slow : sets the speaking speed of the bot.
+* **setup language** :set the default tts language of the bot.
 
-settings : shows all the current settings of the bot.
+* **setup slow** : sets the speaking speed of the bot.
 
-tts : plays a tts message in voice chat.
+* **settings** : shows all the current settings of the bot.
 
-stop : stop a currently playing tts message.
+* **tts** : plays a tts message in voice chat.
 
-join : joins the voice chat you are in.
+* **stop** : stop a currently playing tts message.
 
-leave/dc/disconnect : disconnects bot from voice chat.
+* **join** : joins the voice chat you are in.
 
-translate : translates a foreign language for you.
+* **leave/dc/disconnect** : disconnects bot from voice chat.
 
-lookup : looks up any id it may be channel/person/bot or message.
+* **translate** : translates a foreign language for you.
 
-uptime : sends the uptime of the bot.
+* **lookup** : looks up any id it may be channel/person/bot or message.
 
-prefix : change the prefix of the bot.
+* **uptime** : sends the uptime of the bot.
 
-translate : translates a foreign language for you.
+* **prefix** : change the prefix of the bot.
 
-botinfo : information about the bot.
+* **translate** : translates a foreign language for you.
 
-logs enable : enable the logs you want.
+* **botinfo** : information about the bot.
 
-logs disable : : disable the logs you want.
+* **logs enable** : enable the logs you want.
 
-logs enabled : To see which logs are enabled in the server with thier channel.
+* **logs disable** : disable the logs you want.
+
+* **logs enabled** : To see which logs are enabled in the server with thier channel.
 
 ***
 
